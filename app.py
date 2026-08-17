@@ -7,6 +7,8 @@ from typing import Iterator
 
 try:
 	from mutagen.mp3 import MP3
+import utils.transport
+import utils.session
 except Exception as e:
 	MP3 = None
 

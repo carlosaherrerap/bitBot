@@ -10,7 +10,6 @@ auth_info_baileys/
 qr.png
 
 # Environment Variables
-.env
 
 # Logs
 npm-debug.log*
@@ -31,3 +30,8 @@ temp_auto_push.bat
 temp_interactive_push.bat
 .gitignore
 branch_structure.json
+
+# YouTube Cookies
+cookies.txt
+cookies*.txt
+config.bat
